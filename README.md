@@ -9,6 +9,7 @@ Supports **macOS**, **Linux**, and **Windows**.
 | 1. Source | 2. Clipped (`\clip`) | 3. Processed with Takarir AI: Auto-Typeset |
 | :---: | :---: | :---: |
 | ![Source](./assets/example-1-source.jpg) | ![Clipped](./assets/example-2-clipped.jpg) | ![Auto-Typeset Result](./assets/example-3-result.jpg) |
+| ![Handwritten Source](./assets/example-2-1-source.jpg) | ![Handwritten Clipped](./assets/example-2-2-clipped.jpg) | ![Handwritten Auto-Typeset Result](./assets/example-2-3-result.jpg) |
 
 ## Requirements
 
